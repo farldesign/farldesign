@@ -1,4 +1,14 @@
-## Hi there 👋
+# FARL Design
+### UX Designer focused on creating clear, usable experiences
+
+I believe good design should be invisible - helping people accomplish their goals without getting in the way.
+
+## 🎯 What I Do
+- **User Research & Discovery** - Understanding real user needs and behaviors
+- **Interaction Design** - Crafting logical, accessible user flows
+- **Usability Testing** - Validating designs with real people
+- **UI Design** - Creating clean, purposeful visual interfaces
+
 
 <!--
 **farldesign/farldesign** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
